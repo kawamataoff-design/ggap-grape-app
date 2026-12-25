@@ -39,7 +39,7 @@ export const DEFAULT_MASTERS = {
   capacities: ['100', '250', '300', '500', '1000', '1', '2', '3', '5', '10', '15', '20'],
   units: ['本', '袋', '缶', '箱', 'mL', 'L', 'g', 'kg', '房', '分', '時間'],
   storages: ['農薬庫A', '農薬庫B', '肥料庫A', '肥料庫B'],
-  fields: ['第1ブドウ園', '第2ブドウ園'],
+  fields: ['20圃場', '21圃場'],
   suppliers: ['JA', '農資材店', 'ネット購入'],
   varieties: [
     'シャインマスカット',
@@ -127,7 +127,7 @@ export const DEFAULT_MASTERS = {
 };
 
 export const INITIAL_STATE = {
-  version: 3,
+  version: 4,
   farmName: 'ブドウ部門',
   sourceFileName: 'GLOBALGAP_栽培・農薬・肥料_管理台帳_ブドウ部門',
   masters: structuredClone(DEFAULT_MASTERS),
