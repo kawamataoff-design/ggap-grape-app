@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ggap-grape-v2';
+const CACHE_NAME = 'ggap-grape-v3';
 const ASSETS = [
   './',
   './index.html',
