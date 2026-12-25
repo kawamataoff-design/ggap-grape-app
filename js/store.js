@@ -87,7 +87,7 @@ class AppStore {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return structuredClone(INITIAL_STATE);
       const parsed = JSON.parse(raw);
-      return {
+      const merged = {
         ...structuredClone(INITIAL_STATE),
         ...parsed,
         masters: {
@@ -98,6 +98,11 @@ class AppStore {
         materials: Array.isArray(parsed.materials) ? parsed.materials : [],
         stockTransactions: Array.isArray(parsed.stockTransactions) ? parsed.stockTransactions : []
       };
+      if ((parsed.version || 0) < 3) {
+        merged.masters.varieties = [...DEFAULT_MASTERS.varieties];
+        merged.version = 3;
+      }
+      return merged;
     } catch (e) {
       console.error('Failed to load state:', e);
       return structuredClone(INITIAL_STATE);
