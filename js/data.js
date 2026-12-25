@@ -43,12 +43,7 @@ export const DEFAULT_MASTERS = {
   suppliers: ['JA', '農資材店', 'ネット購入'],
   varieties: [
     'シャインマスカット',
-    '雄宝',
-    '巨峰',
-    'ピオーネ',
-    'ナガノパープル',
-    'クイーンニーナ',
-    'デラウェア'
+    '雄宝'
   ],
   pestsAndGoals: [
     'べと病',
@@ -132,7 +127,7 @@ export const DEFAULT_MASTERS = {
 };
 
 export const INITIAL_STATE = {
-  version: 2,
+  version: 3,
   farmName: 'ブドウ部門',
   sourceFileName: 'GLOBALGAP_栽培・農薬・肥料_管理台帳_ブドウ部門',
   masters: structuredClone(DEFAULT_MASTERS),
