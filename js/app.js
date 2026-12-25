@@ -208,7 +208,6 @@ function renderDashboard() {
   }
 
   const varietyRows = stats.varietySummary
-    .filter((v) => v.harvest > 0 || ['シャインマスカット', '雄宝', '巨峰', 'ピオーネ'].includes(v.variety))
     .map((v) => {
       const rate = v.harvest > 0 ? `${((v.discarded / v.harvest) * 100).toFixed(1)}%` : '0.0%';
       return `
